@@ -214,25 +214,6 @@ h3 {
     color: var(--muted);
 }
 
-.game-card {
-    display: flex;
-    gap: 20px;
-    align-items: center;
-    flex-wrap: wrap;
-}
-
-.game-card img {
-    width: 112px;
-    height: 112px;
-    border-radius: 26px;
-    box-shadow: 0 10px 30px rgba(1, 159, 252, 0.35);
-}
-
-.game-card .info {
-    flex: 1;
-    min-width: 220px;
-}
-
 .buttons {
     display: flex;
     gap: 10px;
