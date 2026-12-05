@@ -1,2 +1,2 @@
-# Chime Game. Add one line per ad network, for AdMob:
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# Chime Game: one line per ad network account, shared by every game whose store listing names chimegame.site.
+google.com, pub-8039083174371240, DIRECT, f08c47fec0942fa0
