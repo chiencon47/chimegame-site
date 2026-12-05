@@ -1,69 +1,52 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Chime Game</title>
-    <meta name="description" content="Chime Game is an independent mobile game studio.">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Chime Game">
-    <meta property="og:title" content="Chime Game">
-    <meta property="og:description" content="Chime Game is an independent mobile game studio.">
-    <meta property="og:url" content="https://chimegame.site/">
-    <meta property="og:image" content="https://chimegame.site/assets/chime-game-banner.jpg">
-    <meta name="twitter:card" content="summary_large_image">
-    <link rel="icon" href="assets/chime-game-icon.png">
-    <link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chime Game</title>
+<meta name="description" content="Chime Game is an independent studio building colourful mobile games that are quick to pick up and hard to put down.">
+<meta property="og:title" content="Chime Game">
+<meta property="og:description" content="Chime Game is an independent studio building colourful mobile games that are quick to pick up and hard to put down.">
+<meta property="og:image" content="https://chimegame.site/static/chime-logo.png">
+<link rel="icon" href="static/chime-logo.png">
+<link rel="stylesheet" href="static/style.css">
 </head>
-<body>
-    <header class="site-header">
-        <div class="wrap">
-            <a class="brand" href="index.html"><img src="assets/chime-game-icon.png" alt="">Chime Game</a>
-            <nav class="nav">
-                <a href="index.html" aria-current="page">Home</a>
-                <a href="privacy.html">Privacy</a>
-                <a href="terms.html">Terms</a>
-            </nav>
-        </div>
-    </header>
-
-    <div class="hero">
-        <img class="banner" src="assets/chime-game-banner.jpg" alt="Chime Game">
-        <div class="tagline">Games you can feel in your fingertips.</div>
-    </div>
-
-    <main>
-        <section>
-            <div class="wrap">
-                <h1>We make <span class="gradient-text">mobile</span> games.</h1>
-                <p class="lead">Chime Game is an independent studio building colourful mobile games that are quick to pick up and hard to put down.</p>
-
-                <h2>Our games</h2>
-                <p>New games are on the way. Check back soon.</p>
-
-                <h2 id="contact">Contact</h2>
-                <div class="grid">
-                    <div class="card">
-                        <h3>Support &amp; feedback</h3>
-                        <p>Questions, bug reports or ideas: <a href="mailto:chimegamestudio@gmail.com">chimegamestudio@gmail.com</a></p>
-                    </div>
-                    <div class="card">
-                        <h3>Privacy requests</h3>
-                        <p>Access or deletion of data: see our <a href="privacy.html#your-rights">Privacy Policy</a> or write to <a href="mailto:chimegamestudio@gmail.com">chimegamestudio@gmail.com</a>.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <div class="wrap">
-            <span>&copy; 2026 Chime Game</span>
-            <nav>
-                <a href="privacy.html">Privacy Policy</a>
-                <a href="terms.html">Terms of Service</a>
-            </nav>
-        </div>
-    </footer>
+<body style="--accent: #7B5CFF; --accent-ink: #FFFFFF">
+<header class="bar">
+  <a class="bar__brand" href=""><img src="static/chime-logo.png" alt="Chime Game" height="44"></a>
+  <nav class="bar__nav">
+    <a href="#games">Our games</a>
+  </nav>
+</header>
+<main>
+<section class="hero hero--studio">
+  <img class="hero__logo" src="static/chime-logo.png" alt="Chime Game">
+  <h1 class="hero__headline">Games you can feel in your fingertips.</h1>
+  <p class="hero__lead">Chime Game is an independent studio building colourful mobile games that are quick to pick up and hard to put down.</p>
+</section>
+<section class="wrap" id="games">
+  <h2>Our games</h2>
+  <div class="grid"><a class="card" href="games/junkborn/" style="--accent: #FFCE2E">
+  <img class="card__art" src="games/junkborn/media/feature.png" alt="" loading="lazy">
+  <div class="card__body">
+    <img class="card__icon" src="games/junkborn/media/icon.png" alt="" width="72" height="72">
+    <div><h3>Junkborn</h3><p>Build a robot mech from scrap and survive endless monster swarms.</p></div>
+  </div>
+</a></div>
+</section>
+<section class="wrap" id="contact">
+  <h2>Contact</h2>
+  <div class="contact">
+    <div><h3>Support &amp; feedback</h3><p>Questions, bug reports or ideas: <a href="mailto:chimegamestudio@gmail.com">chimegamestudio@gmail.com</a></p></div>
+    <div><h3>Privacy requests</h3><p>Access or deletion of data: see the game&#x27;s privacy policy or write to <a href="mailto:chimegamestudio@gmail.com">chimegamestudio@gmail.com</a>.</p></div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="foot__inner">
+    <span>&copy; 2026 Chime Game</span>
+    <span class="foot__links"><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a> · <a href="mailto:chimegamestudio@gmail.com">Contact</a></span>
+  </div>
+</footer>
 </body>
 </html>

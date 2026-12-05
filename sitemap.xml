@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://chimegame.site/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://chimegame.site/privacy.html</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://chimegame.site/terms.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://chimegame.site/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://chimegame.site/games/junkborn/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://chimegame.site/games/junkborn/privacy/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://chimegame.site/privacy.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://chimegame.site/terms.html</loc><lastmod>2026-12-05</lastmod></url>
 </urlset>
